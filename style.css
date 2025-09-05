@@ -1,0 +1,124 @@
+@font-face {
+  font-family: 'SJ Sans Regular';
+  src: url('https://www.sj.se/fonts/sj-sans-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'SJ Sans Bold';
+  src: url('https://www.sj.se/fonts/sj-sans-bold.woff2') format('woff2');
+}
+
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    flex-direction: column;
+    background-image: url("train-bg.webp");
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+nav {
+    background-color: #F9F9F9;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main {
+    align-self: center;
+    margin-top: 10em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-family: "SJ Sans Bold", sans-serif;
+    color: white;
+    font-size: 3.5em;
+    line-height: 0.6;
+}
+
+p {
+    font-family: "SJ Sans Regular", sans-serif;
+}
+
+#nav-logo {
+    margin-left: 30px;
+    width: 60px;
+}
+
+#main-logo {
+    filter: invert(1);
+    width: 150px;
+}
+
+#joke-gen-btn {
+    width: 21em;
+    height: 3.5em;
+    margin-top: 10px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+#joke-gen-btn:active {
+    background-color: lightgray;
+
+}
+
+#joke-text {
+    color: white;
+    max-width: 800px;
+    margin-top: 50px;
+    font-size: 1.2em;
+    border-top: 2px solid white;
+    padding-top: 20px;
+    text-align: center;
+}
+
+#disclaimer {
+    position: fixed;
+    bottom: 0px;
+    color: white;
+    font-size: 0.7em;
+    
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        width: 92vw;
+    }
+    
+    nav {
+        display: none;
+    }
+
+    h1 {
+        font-size: 2.5em;
+    }
+
+    .container {
+        padding: 1em;
+        
+    }
+
+    #joke-text {
+        max-width: 90%;
+    }
+}
