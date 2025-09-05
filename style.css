@@ -75,6 +75,8 @@ p {
     border: none;
     font-size: 1.2em;
     cursor: pointer;
+    color: black;
+    font-weight: 100;
 }
 
 #joke-gen-btn:active {
@@ -97,7 +99,8 @@ p {
     bottom: 0px;
     color: white;
     font-size: 0.7em;
-    
+    padding: 1em;
+    text-wrap: wrap;
 }
 
 @media screen and (max-width: 600px) {
@@ -120,5 +123,12 @@ p {
 
     #joke-text {
         max-width: 90%;
+        font-size: 1em;
+    }
+
+    #joke-gen-btn, #joke-gen-btn:active {
+        max-width: 90vw;
+        height: 3em;
+        font-size: 1em;
     }
 }
